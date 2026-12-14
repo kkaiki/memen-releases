@@ -3,6 +3,15 @@
     <channel>
         <title>Memento</title>
         <item>
+            <title>0.7.95</title>
+            <pubDate>Mon, 14 Dec 2026 16:00:02 +0900</pubDate>
+            <sparkle:version>135</sparkle:version>
+            <sparkle:shortVersionString>0.7.95</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/kkaiki/memen-releases/releases/download/downloads/Memen-0.7.95.dmg" length="40411229" type="application/octet-stream" sparkle:edSignature="gIKKtgLvz98HIObQEgZpvovVyq3yIxIdu8oDsWmP9N81DgPcRJcmT88ZYv+CK4badFsk9EPLy7Vz2kQQX8ESAQ=="/>
+        </item>
+        <item>
             <title>0.7.94</title>
             <pubDate>Mon, 14 Dec 2026 13:50:32 +0900</pubDate>
             <sparkle:version>134</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/kkaiki/memen-releases/releases/download/downloads/Memen-0.7.93.dmg" length="40356075" type="application/octet-stream" sparkle:edSignature="sKOhvJH9Jz4zRz2PQPYZBVHeP26reNSsKolhP5MgC+oxjecwvqoy8eBIl3GmkuhLLGXAIoY5nw/Pg0Dt1DJyBw=="/>
-        </item>
-        <item>
-            <title>0.7.92</title>
-            <pubDate>Fri, 11 Dec 2026 11:40:24 +0900</pubDate>
-            <sparkle:version>132</sparkle:version>
-            <sparkle:shortVersionString>0.7.92</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/kkaiki/memen-releases/releases/download/downloads/Memen-0.7.92.dmg" length="40357360" type="application/octet-stream" sparkle:edSignature="8blv+Ez5lY1H6KwA2fd3Js0hKtndhUjQqnOAKYtVh/qc2OiQq7yTHSYGTho2YENGQ3L/jltSQg30udsoqjJ0Cg=="/>
         </item>
         <item>
             <title>0.5.0</title>
